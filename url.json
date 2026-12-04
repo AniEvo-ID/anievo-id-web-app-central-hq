@@ -5,7 +5,7 @@
       "title": "Auth — AniEvo ID",
       "slug": "anievo-id-auth",
       "domains": {
-        "production": "https://auth.anievo.id/",
+        "production": "https://anievo.id/auth",
         "staging": "https://staging.auth.anievo.id/",
         "development": "http://localhost:4004/"
       },
@@ -73,7 +73,7 @@
       "title": "Money Tracker — AniEvo ID",
       "slug": "anievo-id-money-tracker",
       "domains": {
-        "production": "https://money-tracker.anievo.id/",
+        "production": "https://anievo.id/money-tracker",
         "staging": "https://staging.money-tracker.anievo.id/",
         "development": "http://localhost:4003/"
       },
@@ -144,7 +144,7 @@
       "title": "AniEvo ID — Event",
       "slug": "anievo-id-calendar",
       "domains": {
-        "production": "https://event.anievo.id/",
+        "production": "https://anievo.id/events",
         "staging": "https://staging.calendar.anievo.id/",
         "development": "http://localhost:4005/"
       },
